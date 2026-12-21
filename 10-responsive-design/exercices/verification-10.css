@@ -1,0 +1,38 @@
+.entete {
+    padding: 0 50px;
+    background: #1d3557;
+    color: #fff;
+}
+.catalogue {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   /* colonnes fluides */
+    gap: 20px;
+    list-style: none;
+    padding: 0 10px;                         /* évite de coller aux bords */
+    max-width: 1100px;                       /* limite sans imposer */
+    margin: 0 auto;
+}
+.article {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+.article img {
+    display: block;
+    width: 100%;                             /* suit la largeur de la carte */
+    height: auto;                            /* garde les proportions */
+}
+
+@media (max-width: 600px) {                  /* unité ajoutée */
+    .catalogue {
+        grid-template-columns: 1fr;
+    }
+    .entete {
+        padding: 0 15px;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .catalogue {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
