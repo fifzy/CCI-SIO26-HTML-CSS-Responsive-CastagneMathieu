@@ -1,0 +1,104 @@
+/* ===== Base : petit écran (mobile first) ===== */
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    color: #222;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.entete {
+    padding: 16px;
+    background: #1b1424;
+    color: #fff;
+}
+
+.entete h1 {
+    margin: 0 0 12px;
+    font-size: 1.6rem;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu a {
+    color: #d4a64a;
+}
+
+.page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.presentation {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.grille {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.carte {
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-top: 4px solid #d4a64a;
+}
+
+.carte h3 {
+    margin-top: 0;
+}
+
+.pied {
+    padding: 16px;
+    background: #1b1424;
+    color: #fff;
+    text-align: center;
+}
+
+@media (min-width: 600px) {
+    .entete {
+        padding: 20px 32px;
+    }
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+    .grille {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .presentation {
+        flex-direction: row;
+        align-items: center;
+    }
+    .presentation-image,
+    .presentation-texte {
+        flex: 1;
+        min-width: 0;
+    }
+    .grille {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
