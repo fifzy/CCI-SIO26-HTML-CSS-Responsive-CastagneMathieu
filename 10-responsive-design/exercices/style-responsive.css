@@ -1,0 +1,63 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.bandeau {
+    width: 100%;
+    padding: 20px 40px;
+    background: #1d3557;
+    color: #fff;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.menu a {
+    color: #fff;
+}
+.menu a {
+    width: 180px;
+    color: #fff;
+}
+.page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+.photo {
+    max-width: 100%;
+    height: auto;
+}
+.activites {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.carte {
+    flex: 1 1 250px;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+.pied {
+    width: 100%;
+    padding: 20px 40px;
+    background: #eee;
+}
+
+@media (max-width: 600px) {
+    .bandeau,
+    .pied {
+        padding: 12px 16px;
+    }
+.menu {
+        flex-direction: column;
+        gap: 8px;
+    }
+.carte {
+        flex: 1 1 100%;
+    }
+}
